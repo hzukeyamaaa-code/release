@@ -132,4 +132,4 @@ Markdown のメモと、開発でよく使う小さなツールをまとめた�
 
 設定と位置は `%LOCALAPPDATA%\LiteClock\settings.ini` に保存されます。時計を終了してからこのファイルを削除すると初期設定に戻ります。
 
-Teams の未読件数を小さな赤いバッジで表示する試験版は [LiteClock_TeamsBadge_v1](https://github.com/hzukeyamaaa-code/release/releases/tag/LiteClock_TeamsBadge_v1) にあります（右クリックでオン・オフ、Windows や Teams の更新で表示されなくなる可能性があります）。
+Teams の未読件数を小さな赤いバッジで表示する試験版は [LiteClock_TeamsBadge_v2](https://github.com/hzukeyamaaa-code/release/releases/tag/LiteClock_TeamsBadge_v2) にあります（右クリックでオン・オフ、Windows や Teams の更新で表示されなくなる可能性があります）。
