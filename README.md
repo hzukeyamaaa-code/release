@@ -19,13 +19,13 @@ Tablacus Explorer に近い使い勝手の、軽量なタブ型ファイラー�
 
 クリップボード履歴、スクリーンショット、Markdown メモ、定型文、タスクをまとめて扱う常駐ツールです（Windows 10 / 11、64bit）。
 
-[ClipboardPlus_v6 の ClipboardPlus.exe をダウンロード](https://github.com/hzukeyamaaa-code/release/releases/download/ClipboardPlus_v6/ClipboardPlus.exe)
+[ClipboardPlus_v9 の ClipboardPlus.exe をダウンロード](https://github.com/hzukeyamaaa-code/release/releases/download/ClipboardPlus_v9/ClipboardPlus.exe)
 
 ### 使い方
 
 1. `ClipboardPlus.exe` を好きな場所へ置きます。
 2. ダブルクリックで起動すると通知領域に常駐します（.NET の追加インストールは不要です）。
-3. `Win+Alt+V` または通知領域のアイコンで画面を開きます。
+3. `Win+V` または通知領域のアイコンで画面を開きます。`Win+V` を登録できない環境では、設定で別のキーに変えてください。
 
 ### できること
 
@@ -34,11 +34,12 @@ Tablacus Explorer に近い使い勝手の、軽量なタブ型ファイラー�
 - **メモ**: Markdown 編集・プレビュー、カテゴリ・タグ、添付、編集履歴、複数選択
 - **定型文**: よく使う文章をグループ化して再利用
 - **タスク**: 階層、優先度、期限、繰り返し、通知、アーカイブ、メモとの 1 対 1 の紐づけ
-- **独立ウィンドウ**: メモとタスクリストをタブで開き、最前面固定・メイン画面への復帰が可能
+- **独立ウィンドウ**: メモとタスクリストをタブで開き、最前面固定・アイコン化・メイン画面への復帰が可能
 
 | 操作 | キー |
 |---|---|
-| 画面を開く | Win+Alt+V（設定で変更可能） |
+| 画面を開く | Win+V（設定で変更可能） |
+| 独立ウィンドウをアイコン化・元に戻す | Win+Alt+V（設定で変更・解除可能） |
 | タブを直接開く | Ctrl+1 ～ 5 |
 | 前後のタブへ移動 | Ctrl+Tab / Ctrl+Shift+Tab |
 | 検索 | Ctrl+F |
