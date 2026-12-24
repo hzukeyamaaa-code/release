@@ -19,7 +19,7 @@ Tablacus Explorer に近い使い勝手の、軽量なタブ型ファイラー�
 
 クリップボード履歴、スクリーンショット、Markdown メモ、定型文、タスクをまとめて扱う常駐ツールです（Windows 10 / 11、64bit）。
 
-[ClipboardPlus_v9 の ClipboardPlus.exe をダウンロード](https://github.com/hzukeyamaaa-code/release/releases/download/ClipboardPlus_v9/ClipboardPlus.exe)
+[ClipboardPlus_v10 の ClipboardPlus.exe をダウンロード](https://github.com/hzukeyamaaa-code/release/releases/download/ClipboardPlus_v10/ClipboardPlus.exe)
 
 ### 使い方
 
