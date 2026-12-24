@@ -19,7 +19,7 @@ Tablacus Explorer に近い使い勝手の、軽量なタブ型ファイラー�
 
 クリップボード履歴、スクリーンショット、Markdown メモ、定型文、タスクをまとめて扱う常駐ツールです（Windows 10 / 11、64bit）。
 
-[ClipboardPlus_v10 の ClipboardPlus.exe をダウンロード](https://github.com/hzukeyamaaa-code/release/releases/download/ClipboardPlus_v10/ClipboardPlus.exe)
+[ClipboardPlus_v11 の ClipboardPlus.exe をダウンロード](https://github.com/hzukeyamaaa-code/release/releases/download/ClipboardPlus_v11/ClipboardPlus.exe)
 
 ### 使い方
 
@@ -29,7 +29,7 @@ Tablacus Explorer に近い使い勝手の、軽量なタブ型ファイラー�
 
 ### できること
 
-- **すべて**: コピーした文字・画像の履歴。ピン留め、検索、貼り付け、メモへの追加
+- **クリップボード**: コピーした文字・画像の履歴。ピン留め、検索、貼り付け、メモへの追加
 - **スクリーンショット**: Windows のスクリーンショットフォルダーを監視
 - **メモ**: Markdown 編集・プレビュー、カテゴリ・タグ、添付、編集履歴、複数選択
 - **定型文**: よく使う文章をグループ化して再利用
@@ -47,7 +47,7 @@ Tablacus Explorer に近い使い勝手の、軽量なタブ型ファイラー�
 | 保存 | Ctrl+S |
 | 閉じる | Esc |
 
-設定画面では、自動起動、起動時の表示、ホットキー、ショートカットの上書き、自動保存、Undo、編集履歴、期限通知などを変更できます。ショートカットの上書きは既定で無効です。管理者として実行しているアプリが前面にある場合、通常権限の ClipboardPlus からそのキーを横取りできません。
+設定画面では、自動起動、起動時の表示、ホットキー、ショートカットの上書き、自動保存、Undo、編集履歴、タスク機能の ON/OFF、期限通知などを変更できます。メモ・タスクリストに付けるタグの登録と、変更できないショートカットキーの一覧も設定画面にあります。ショートカットの上書きは既定で無効です。管理者として実行しているアプリが前面にある場合、通常権限の ClipboardPlus からそのキーを横取りできません。
 
 データは `%LOCALAPPDATA%\ClipboardPlus` に保存します。v6 の初回起動で `library.json` や `tasks.json` を移行する場合があり、移行前のファイルは `backup\` に保存されます。新しい版で保存したデータを旧版で再保存すると新しい項目が失われる可能性があるため、旧版との往復利用は避けてください。
 
